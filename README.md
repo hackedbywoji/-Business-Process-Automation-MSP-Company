@@ -1,5 +1,12 @@
 # 🖨️ Print Consumables Automation — MSP Internal Project
 
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)](https://playwright.dev/)
+[![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)](https://azure.microsoft.com/)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?logo=telegram&logoColor=white)](https://telegram.org/)
+[![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
+
+
 This is a system I built from scratch while working as an IT technician at an MSP that handles managed print services for 70+ clients across Spain. The idea started simple: every time a printer ran low on toner, someone had to read an email, figure out who the client was, decide how to ship it, generate a delivery note manually, and notify the team. Multiple times a day. I automated all of it.
 
 It's been running in production since June 2026 on a Windows 365 Cloud PC.
